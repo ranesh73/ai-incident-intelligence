@@ -1,4 +1,4 @@
-# Customer Churn Prediction
+﻿# Customer Churn Prediction
 
 Predicts which bank customers are likely to churn (close their account), using classification models trained on 10,000 customer records — credit score, age, balance, product count, activity status, and geography.
 
@@ -46,3 +46,4 @@ Python, pandas, scikit-learn, matplotlib, Streamlit
 
 ## Dataset
 [Churn Modelling dataset, Kaggle](https://www.kaggle.com/datasets/shrutimechlearn/churn-modelling)
+
